@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "QEC QuickFill",
+  "version": "1.0.0",
+  "description": "Locally fills visible QEC rating and comment fields after you choose the answers. Never submits forms.",
+  "action": {
+    "default_title": "QEC QuickFill",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
