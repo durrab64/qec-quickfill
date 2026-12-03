@@ -9,30 +9,23 @@
 <body>
   <main>
     <header>
-      <div class="mark" aria-hidden="true">Q</div>
+      <div class="mark">Q</div>
       <div><h1>QEC QuickFill</h1><p>Local form assistant</p></div>
     </header>
 
     <label for="pattern">Rating pattern</label>
-    <select id="pattern" aria-required="true">
-      <option value="" disabled selected>Choose a pattern…</option>
+    <select id="pattern">
       <option value="alternate">Alternate 5 / 4</option>
       <option value="4">All 4 — Very Good</option>
       <option value="5">All 5 — Excellent</option>
     </select>
-    <p class="hint">Choose explicitly. No rating is selected automatically.</p>
 
-    <label for="comment">Your comment</label>
-    <textarea id="comment" rows="4" aria-describedby="comment-hint" aria-required="true" placeholder="Write your own comment (at least 40 characters)…"></textarea>
-    <p class="hint" id="comment-hint"><span id="count">0 / 40 characters minimum</span>. Leading and trailing spaces are not counted. This text stays in the popup and the page; it is never sent anywhere.</p>
+    <label for="comment">Comments</label>
+    <textarea id="comment" rows="4">The course was informative and well structured.</textarea>
+    <p class="hint"><span id="count">48</span> characters. Review this comment so it accurately reflects your experience.</p>
 
-    <div class="checks">
-      <label class="check"><input type="checkbox" id="replaceRatings"> Replace ratings I already selected</label>
-      <label class="check"><input type="checkbox" id="replaceComments"> Replace existing comment text</label>
-    </div>
-
-    <button id="fill" type="button">Fill visible fields</button>
-    <div id="status" role="status" aria-live="polite">Open the QEC evaluation page, choose a pattern, and write your own comment.</div>
+    <button id="fill">Fill visible fields</button>
+    <div id="status" role="status" aria-live="polite">Open the QEC evaluation page, then fill.</div>
     <p class="warning">This tool only fills fields. It never clicks Submit. Review every answer before submitting yourself.</p>
     <footer>Runs locally in this browser. No data is sent anywhere.</footer>
   </main>
